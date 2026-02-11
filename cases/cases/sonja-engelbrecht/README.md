@@ -62,5 +62,3 @@ https://www.wochenblatt-news.de/ueberregional/knochen-bei-suche-im-mordfall-sonj
 https://en.wikipedia.org/wiki/Death_of_Sonja_Engelbrecht
 
 https://muenchen.t-online.de/region/muenchen/id_100138192/mord-an-sonja-engelbrecht-vielleicht-letzte-moeglichkeit-fall-zu-klaeren-.html
-
-[Sonja Engelbrecht.pdf](https://github.com/user-attachments/files/25236980/Sonja.Engelbrecht.pdf)
